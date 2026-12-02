@@ -1,0 +1,19 @@
+# Рычащие.
+
+# Создайте базовый класс Animal с методом speak, который возвращает строку "Ррррр!".
+# Затем создайте дочерний класс Dog, который будет наследовать от Animal и переопределять метод speak,
+# добавляя к поведению родительского класса собственное поведение с использованием метода super().
+
+# Напишите тут ваш код
+
+class Animal:
+    def speak(self):
+        return "Ppppp!"
+
+class Dog(Animal):
+    def speak(self):
+        parent = super().speak()
+        return f"{parent}. !!"
+
+dog = Dog()
+print(dog.speak())
