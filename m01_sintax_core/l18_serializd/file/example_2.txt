@@ -1,0 +1,9 @@
+This is a new file.Мы добавили эту линию.
+И эту тоже.
+
+Мы добавили эту линию.
+И эту тоже.
+Hello worldHello world
+
+Hello world
+Hello world
