@@ -1,31 +1,25 @@
-# Выполнение GET-запроса с использованием http.client
+import requests
 
-# Напишите программу, которая выполняет GET-запрос на сервер, читает и выводит ответ.
-# Программа должна обрабатывать возможные ошибки.
+# def load_image(image_url, path):
+#     response = requests.get(image_url)
+#     image = response.content
+#     with open(path, "wb") as f:
+#         f.write(image)
+#
+# url = "https://www.rusfootball.info/uploads/posts/2024-05/1717058065_42b5aaf8-90bb-44c0-8876-6f8e70a39bb6.jpeg"
+# path = "img.jpg"
+#
+# load_image(url, path)
 
-# Напишите тут ваш код
+def load_caravelle(search_url, path):
+    print(requests.get(search_url))
+    # result = response.content
+    # with open(path, "wb") as f:
+    #     f.write(result)
 
-import http.client
 
-conn = None
 
-try:
-    conn = http.client.HTTPConnection("https://fakestoreapi.com/")
+url = "https://auto.ru/moskva/cars/volkswagen/caravelle-long/all/"
+path = "result.txt"
 
-    conn.request("GET", "/products")
-
-    response = conn.getresponse()
-
-    print(response.status, response.reason)
-
-    data = response.read().decode('utf-8')
-    print(data)
-    conn.close()
-except http.client.HTTPException as e:
-    print("HTTP error occurred:", e)
-except Exception as e:
-    print("An error occurred:", e)
-finally:
-    while conn:
-        conn.close()
-
+load_caravelle(url, path)
